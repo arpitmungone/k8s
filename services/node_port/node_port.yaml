@@ -1,12 +1,14 @@
 apiVersion: v1
 kind: Service
-metadata: 
-  name: nginx-service
+metadata:
+  name: application-service
 spec:
-  type: ClusterIP
+  type: NodePort
   selector:
-    app: nginx
+    app: np
   ports:
     - protocol: TCP
       port: 80
       targetPort: 80
+      nodePort: 30000
+      

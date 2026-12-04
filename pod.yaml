@@ -1,12 +1,12 @@
 apiVersion: v1
 kind: Pod
 metadata:
-  name: nginx
+  name: application
   labels:
-    app: nginx
+    app: np
 spec:
   containers:
-  - name: nginx
-    image: nginx:latest
-    ports:
-    - containerPort: 80
+    - name: app
+      image: mayurpandit25/ecommerce-cartify:v1.0
+      ports:
+        containerPort: 80
