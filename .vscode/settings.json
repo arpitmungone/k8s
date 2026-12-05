@@ -1,5 +1,0 @@
-{
-    "yaml.schemas": {
-        "kubernetes://schema/v1@pod": "file:///c%3A/k8s/pod.yaml"
-    }
-}
