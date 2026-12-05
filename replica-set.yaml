@@ -1,8 +1,0 @@
-apiVersion: apps/v1
-kind: ReplicaSet
-metadata:
-  name: application-replicaset
-spec:
-  replicas: 3
-  
-    
