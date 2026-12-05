@@ -4,10 +4,10 @@ metadata:
   name : application-service
 spec: 
   type: NodePort
-  slelector: 
+  selector: 
     app: replicaset
   ports:
-    - prorocol: TCP
+    - protocol: TCP
       port: 80
       targetPort: 80
       nodePort: 30000
