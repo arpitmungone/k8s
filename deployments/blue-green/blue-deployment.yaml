@@ -8,8 +8,9 @@ spec:
     matchLabels:
       app: blue
   template:
-    labels:
-      app: blue
+    metadata:
+      labels:
+        app: blue
     spec:
       containers:
         - name: nginx
