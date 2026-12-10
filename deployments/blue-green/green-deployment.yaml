@@ -1,0 +1,18 @@
+apiVersion: apps/v1
+kind: Deployment 
+metadata:
+  name: green
+spec:
+  replicas: 5
+  selector:
+    matchLabels:
+      app: green
+  template:
+    labels:
+      app: green
+    spec:
+      containers:
+        - name: nginx-1
+          image: mayurpandit25/ecommerce-cartify:v2.0
+          ports:
+            - containerPort: 80

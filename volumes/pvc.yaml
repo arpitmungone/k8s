@@ -1,11 +1,11 @@
 apiVersion: v1 
-kind: PersistentVolumeclaim
-metadata:
+kind: PersistentVolumeClaim 
+metadata: 
   name: mypvc
-spec:
+spec: 
   storageClassName: standard
   accessModes:
     - ReadWriteOnce
-  resource:
+  resources:
     requests:
       storage: 5Gi
