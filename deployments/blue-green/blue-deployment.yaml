@@ -8,7 +8,7 @@ spec:
     matchLabels:
       app: blue
   template:
-    lables:
+    labels:
       app: blue
     spec:
       containers:
