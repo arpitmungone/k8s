@@ -1,16 +1,21 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: recreate-deployment
+  name: roling-update
 spec:
+  replicas: 20
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: "25%"
+      maxUnavailable: "25%"
   selector:
     matchLabels:
-      app: recreate
-  replicas: 20
-  template: 
+      app: rolling-update
+  template:
     metadata:
       labels:
-        app: recreate
+        app: rolling-update
     spec:
       containers:
         - name: nginx
