@@ -17,4 +17,3 @@ spec:
           image: mayurpandit25/ecommerce-cartify:v2.0
           ports:
             - containerPort: 80
-      
