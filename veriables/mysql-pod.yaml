@@ -13,7 +13,7 @@ spec:
         - configMapRef:
             name:  mysql-config
         - secretRef:
-            name: my-secret
+            name: my-secrets
       # env:
       #   - name: MYSQL_USER
       #     valueFrom:
@@ -30,11 +30,11 @@ spec:
       #   - name: MYSQL_PASSWORD
       #     valueFrom:
       #       secretKeyRef:
-      #         name: my-secret
+      #         name: my-secrets
       #         key: MYSQL_PASSWORD
 
       #   - name: MYSQL_ROOT_PASSWORD
       #     valueFrom:
       #       secretKeyRef:
-      #         name: my-secret
+      #         name: my-secrets
       #         key: MYSQL_ROOT_PASSWORD
